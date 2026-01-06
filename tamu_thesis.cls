@@ -388,21 +388,21 @@
 
 %%% ToC After title information
 \renewcommand{\cftaftertoctitle}{                                               % Adds 'Page' above the page number in TOC
-  \hfill\mbox{}\vskip2\doubleSpace
+  \hfill\mbox{}\vskip2\singleSpace
   \hfill\normalfont{Page}
 }
 \renewcommand{\cftafterloftitle}{                                               % Add 'FIGURE' (left justified) and 'Page' (right justified) after LoF Title
-  \hfill\mbox{}\vskip2\doubleSpace
+  \hfill\mbox{}\vskip2\singleSpace
   {\normalfont FIGURE}\hfill{\normalfont Page}
 } 
 \renewcommand{\cftafterlottitle}{                                               % Add 'TABLE' (left justified) and 'Page' (right justified) after LoT Title
-  \hfill\mbox{}\vskip2\doubleSpace
+  \hfill\mbox{}\vskip2\singleSpace
   \normalfont{TABLE}\hfill{\normalfont Page} 
 }
 
 %%% ToC What to do before figure/table entires
-\renewcommand{\cftbeforefigskip}{\singleSpace}
-\renewcommand{\cftbeforetabskip}{\singleSpace}
+\renewcommand{\cftbeforefigskip}{\dimexpr\doubleSpace-\singleSpace\relax}
+\renewcommand{\cftbeforetabskip}{\dimexpr\doubleSpace-\singleSpace\relax}
 
 %%% ToC Fix some spacing
 \preto\section{                                                                 % Double space between chapter and first section
@@ -455,7 +455,7 @@
     A \the\PaperType{}\\by\\\MakeUppercase{\the\FullName}                       % Paper type and name
     \vskip\titleSpacing
     \begin{singlespace}                                                         % Print the next section in single space
-      Submitted to the Office of Graduate and Professional Studies of \\
+      Submitted to the Graduate and Professional School of \\
       Texas A\&M University \\
       in partial fulfillment of the requirements for the degree of \\
     \end{singlespace}                                                           % End single spacing
